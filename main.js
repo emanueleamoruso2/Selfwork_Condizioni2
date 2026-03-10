@@ -1,4 +1,4 @@
-let temp = Number(prompt('Scegli un numero'));
+let temp = prompt('Scegli un numero');
 if (temp<-10){
 console.log('copriti... ancora ti raffreddi');
 }
